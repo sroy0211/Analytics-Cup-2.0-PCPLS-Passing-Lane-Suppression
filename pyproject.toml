@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcpls"
+version = "0.1.0"
+description = "Phase-Conditioned Passing-Lane Suppression (PC-PLS) for football defensive positioning"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE.md"]
+requires-python = ">=3.11"
+authors = [{ name = "Souvik Roy" }]
+dependencies = [
+    "numpy",
+    "pandas>=2.2",
+    "scipy",
+    "statsmodels",
+    "shapely",
+    "pyarrow",
+    "orjson",
+    "requests",
+    "matplotlib",
+    "mplsoccer",
+    "streamlit>=1.49",
+    "plotly",
+]
+
+[tool.setuptools.packages.find]
+include = ["pcpls*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
