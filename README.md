@@ -50,7 +50,7 @@ About half of the threat removed comes from passes that were never played: exact
 
 ## Who it is for
 
-The plain-English Streamlit dashboard lets **scouts** rank defenders on positioning with honest ranges, **coaches** replay any moment to see which lanes were closed and by whom, and **players** see what off-ball positioning is worth.
+The Streamlit dashboard lets **scouts** rank defenders on positioning with honest ranges, **coaches** replay any moment to see which lanes were closed and by whom, and **players** see what off-ball positioning is worth.
 
 ## Limitations
 
