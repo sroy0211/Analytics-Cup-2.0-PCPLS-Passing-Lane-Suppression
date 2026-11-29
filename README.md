@@ -2,7 +2,7 @@
 
 **Analytics Cup 2.0 · Defensive Positioning · SkillCorner A-League 2024/25 open data**
 
-**Video (3 min):** VIDEO_LINK_HERE · **Run it in your browser:** [Open in Colab](https://colab.research.google.com/github/sroy0211/Analytics-Cup-2.0-PCPLS-Passing-Lane-Suppression/blob/main/notebooks/PC_PLS_Analytics_Cup.ipynb)
+**Video (3 min):** VIDEO_LINK_HERE · **Live dashboard:** [pcpls-passing-lane-suppression.streamlit.app](https://pcpls-passing-lane-suppression.streamlit.app/) · **Reproduce in your browser:** [Open in Colab](https://colab.research.google.com/github/sroy0211/Analytics-Cup-2.0-PCPLS-Passing-Lane-Suppression/blob/main/notebooks/PC_PLS_Analytics_Cup.ipynb)
 
 ## The idea
 
@@ -62,7 +62,7 @@ The Streamlit dashboard lets **scouts** rank defenders on positioning with hones
 
 ## Reproduce it
 
-Only SkillCorner open data is used, downloaded at run time (pinned to commit `4340d27`) and never stored here.
+Only SkillCorner open data is used, downloaded at run time (pinned to commit `4340d27`). The live dashboard reads the verified outputs on the `dashboard-data` branch.
 
 **Colab (no install):** open the link at the top and click Runtime → Run all. In about 10 minutes it runs the tests, the pipeline and a check against the published numbers, then prints a dashboard link.
 
@@ -83,4 +83,4 @@ Outputs go to `./analytics_cup/`; set `PCPLS_BASE_DIR` to change this. Leave out
 
 ## Credits and licence
 
-Data: [SkillCorner open data](https://github.com/SkillCorner/opendata); no data is redistributed here. Code: MIT licence (`LICENSE.md`). Author: Souvik Roy.
+Data: [SkillCorner open data](https://github.com/SkillCorner/opendata) (MIT licence). `main` holds code only; the `dashboard-data` branch holds the derived outputs and match info, with SkillCorner's licence. Code: MIT licence (`LICENSE.md`). Author: Souvik Roy.
