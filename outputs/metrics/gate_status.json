@@ -1,0 +1,26 @@
+{
+  "run_id": "20261122T005827Z",
+  "data_commit": "4340d27",
+  "gate_passed": true,
+  "status": "passed",
+  "written_at": "2026-11-22T01:03:15.744860+00:00",
+  "counts": {
+    "matches": 20,
+    "lanes": 39625,
+    "decisions": 8757,
+    "qualified_players": 92
+  },
+  "rows": {
+    "pcpls_lanes.parquet": 39625,
+    "pcpls_credits.parquet": 16479,
+    "pcpls_profiles.parquet": 255,
+    "pcpls_players.parquet": 719
+  },
+  "checks": {
+    "all 20 matches processed": true,
+    "geometry implementations agree": true,
+    "possession context coverage \u2265 90%": true,
+    "\u2265 5,000 evaluation decisions": true,
+    "Threat Denied non-negative": true
+  }
+}
