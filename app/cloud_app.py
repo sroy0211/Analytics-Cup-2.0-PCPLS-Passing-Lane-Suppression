@@ -15,7 +15,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-DATA_COMMIT = "b5bf8adf8c3f56dbe11bf4886d9b4bc26536cf43"  # dashboard-data branch
+DATA_COMMIT = "6ce21fe3a061b415373af1792fb4bbb52ed90236"  # dashboard-data branch
 ZIP_URL = (
     "https://codeload.github.com/sroy0211/Analytics-Cup-2.0-PCPLS-Passing-Lane-Suppression"
     f"/zip/{DATA_COMMIT}"

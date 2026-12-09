@@ -2,7 +2,7 @@
 
 **Analytics Cup 2.0 · Defensive Positioning · SkillCorner A-League 2024/25 open data**
 
-**Video (3 min):** (https://youtu.be/ZnTFzI6XNnQ) · **Live dashboard:** [pcpls-passing-lane-suppression.streamlit.app](https://pcpls-passing-lane-suppression.streamlit.app/) · **Reproduce in your browser:** [Open in Colab](https://colab.research.google.com/github/sroy0211/Analytics-Cup-2.0-PCPLS-Passing-Lane-Suppression/blob/main/notebooks/PC_PLS_Analytics_Cup.ipynb)
+**Video (3 min):** [youtu.be/ZnTFzI6XNnQ](https://youtu.be/ZnTFzI6XNnQ) · **Live dashboard:** [pcpls-passing-lane-suppression.streamlit.app](https://pcpls-passing-lane-suppression.streamlit.app/) · **Reproduce in your browser:** [Open in Colab](https://colab.research.google.com/github/sroy0211/Analytics-Cup-2.0-PCPLS-Passing-Lane-Suppression/blob/main/notebooks/PC_PLS_Analytics_Cup.ipynb)
 
 ## The idea
 
